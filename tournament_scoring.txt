@@ -1,0 +1,381 @@
+Action Category
+Actions
+Base Points
+Goalkeepers
+Defenders
+Midfielders
+Forwards
+Appearance
+
+Starts
+
+10
+
+Appearance
+
+Subbed On
+
+5
+
+Goals
+
+Goals
+
+50
+
+Shooting
+
+Shots on Target
+
+10
+
+Shooting
+
+Shots Blocked By Opponent
+
+3
+
+Shooting
+
+Big Chances Missed
+
+-10
+
+-3
+
+-5
+
+Shooting
+
+Shots Off Target
+
+0
+
+-1
+
+-3
+
+Assists
+
+Assists
+
+30
+
+Assists
+
+Assists - Penalties Won
+
+30
+
+Passing
+
+Assists the Assister
+
+10
+
+Passing
+
+Big Chances Created
+
+10
+
+Passing
+
+Accurate Passes - Opponenets Half
+
+0.75
+
+Passing
+
+Accurate Passes - Own Half
+
+0.25
+
+Attacking
+
+Miscontrols
+
+0
+
+-5
+
+-5
+
+-3
+
+-1
+
+Attacking
+
+Dispossessions
+
+0
+
+-5
+
+-5
+
+-3
+
+-1
+
+Attacking
+
+Successful Dribbles
+
+3
+
+1
+
+2
+
+Attacking
+
+Fouls Won
+
+2
+
+Attacking
+
+Penalties Won
+
+10
+
+Attacking
+
+Offsides
+
+0
+
+-3
+
+-3
+
+Clean Sheet
+
+Clean Sheet (play 45+ mins)
+
+0
+
+40
+
+30
+
+10
+
+Defending
+
+Goals Conceded
+
+0
+
+-5
+
+-5
+
+-3
+
+Defending
+
+Blocked Shots
+
+5
+
+Defending
+
+Block Shots - Six Yards
+
+8
+
+Defending
+
+Duels Lost
+
+0
+
+-3
+
+-3
+
+-2
+
+-1
+
+Defending
+
+Duels Won
+
+3
+
+Defending
+
+Successful Tackles
+
+3
+
+Defending
+
+Last Player Tackles
+
+10
+
+Defending
+
+Recoveries
+
+2
+
+Defending
+
+Effective Clearances
+
+1
+
+Defending
+
+Effective Headed Clearances
+
+1
+
+Defending
+
+Interceptions
+
+3
+
+Defending
+
+Interceptions in Box
+
+5
+
+Defending
+
+Crossed Blocked
+
+2
+
+Defending
+
+Clearances off line
+
+20
+
+Saves
+
+Saves Penalty
+
+30
+
+Saves
+
+Saves from shot (outside box)
+
+3
+
+Saves
+
+Saves from shot (inside box)
+
+5
+
+Goalkeeping
+
+Successful Sweeper Keepers
+
+3
+
+Goalkeeping
+
+Smothers
+
+3
+
+Goalkeeping
+
+Punches
+
+3
+
+Goalkeeping
+
+Catches Cross
+
+3
+
+Goalkeeping
+
+Pick Ups
+
+1
+
+Goalkeeping
+
+Six Second Violations
+
+-5
+
+Goalkeeping
+
+Crosses Not Claimed
+
+-5
+
+Errors
+
+Own Goals
+
+-20
+
+Errors
+
+Penalty Given Away
+
+-20
+
+Errors
+
+Red Card
+
+-20
+
+Errors
+
+Yellow Card
+
+-10
+
+Errors
+
+Errors leading to goal
+
+0
+
+-20
+
+-20
+
+-10
+
+-10
+
+Errors
+
+Errors leading to shot
+
+0
+
+-10
+
+-10
+
+-5
+
+-5
+
+Errors
+
+Fouls
+
+-3
+

@@ -1,0 +1,22 @@
+player_prices = {
+    'lamine yamal': 0.775, 'mbappé': 0.517, 'olise': 0.288, 'haaland': 0.258,
+    'mohamed salah': 0.204, 'kane': 0.199, 'vinícius júnior': 0.157,
+    'raphinha': 0.153, 'pedri': 0.149, 'dembélé': 0.139, 'vitinha': 0.138,
+    'kimmich': 0.131, 'hakimi': 0.129, 'díaz': 0.128, 'saka': 0.124,
+    'bruno fernandes': 0.120, 'palmer': 0.111, 'van dijk': 0.110,
+    'saliba': 0.0826, 'alexander-arnold': 0.0822, 'koundé': 0.0764,
+    'gvardiol': 0.0661, 'gabriel magalhães': 0.0654, 'amir rrahmani': 0.0603,
+    'alvarez': 0.0603, 'valverde': 0.0585, 'cubarsí': 0.0573,
+    'greenwood': 0.0564, 'caicedo': 0.0545, 'watkins': 0.0541,
+    'mctominay': 0.0516, 'bastoni': 0.0481, 'kudus': 0.0469,
+    'rúben dias': 0.0461, 'matheus cunha': 0.0455, 'tah': 0.0454,
+    'mbeumo': 0.0448, 'pedro neto': 0.0442, 'dumfries': 0.0436,
+    'rafael leão': 0.0430, 'fernández': 0.0424, 'porro': 0.0395,
+    'omar marmoush': 0.0360, 'yildiz': 0.0360, 'burkardt': 0.0324,
+    'tonali': 0.0320, 'gibbs-white': 0.0308, 'akliouche': 0.0307,
+    'barella': 0.0295, 'di lorenzo': 0.0286, 'konsa': 0.0277,
+    'aina': 0.0276, 'romagnoli': 0.0248, 'locatelli': 0.0233,
+    'singo': 0.0215, 'upamecano': 0.110, 'cucurella': 0.095,
+    'doué': 0.0920, 'ruiz': 0.0716, 'guirassy': 0.0670,
+    'ekitiké': 0.0751, 'svensson': 0.075
+}

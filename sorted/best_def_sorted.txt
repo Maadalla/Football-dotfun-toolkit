@@ -1,0 +1,23 @@
+Hakimi: 120.0
+Gvardiol: 110.0
+Upamecano: 110.0
+van dijk: 106.0
+Saliba: 104.0
+Rahmani: 100.0
+Arnold: 100.0
+Tah: 97.0
+Kounde: 97.0
+Di Lorenzo: 95.0
+Cucurella: 95.0
+Gabriel: 95.0
+Dias: 92.0
+Romagnoli: 90.0
+Porro: 88.0
+Konsa: 86.0
+Bastoni: 85.0
+Cubarsi: 85.0
+Aina: 85.0
+Tapsoba: 85.0
+Singo: 85.0
+Svensson: 75.0
+Dumfries: 70.0
